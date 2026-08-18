@@ -1,0 +1,1 @@
+INSERT INTO AddCol VALUES (1);

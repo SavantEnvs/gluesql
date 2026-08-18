@@ -1,0 +1,1 @@
+SELECT LOG2(32) as log2_with_int;

@@ -1,0 +1,1 @@
+SELECT ratio, COUNT(*) FROM Item GROUP BY ratio

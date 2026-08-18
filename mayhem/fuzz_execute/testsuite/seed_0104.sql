@@ -1,0 +1,1 @@
+SELECT SUBSTR('ssand', 2) || LOWER('WICH') AS test FROM Concat;

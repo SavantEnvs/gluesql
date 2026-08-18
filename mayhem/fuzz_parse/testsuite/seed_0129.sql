@@ -1,0 +1,1 @@
+SELECT TO_TIMESTAMP('2015-05 23', '%Y-%d %H') AS timestamp

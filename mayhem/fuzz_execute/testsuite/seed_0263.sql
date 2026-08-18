@@ -1,0 +1,1 @@
+SELECT * FROM MissingTable LIMIT 1;

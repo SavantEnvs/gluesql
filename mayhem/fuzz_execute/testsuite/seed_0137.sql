@@ -1,0 +1,1 @@
+SELECT id FROM Hunter WHERE -name < 1.0

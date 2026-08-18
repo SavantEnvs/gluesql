@@ -1,0 +1,1 @@
+SELECT ['GlueSQL', 1, True] [0] AS list;

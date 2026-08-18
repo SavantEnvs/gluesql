@@ -1,0 +1,1 @@
+SELECT VARIANCE(quantity), VARIANCE(DISTINCT quantity) FROM Item

@@ -1,0 +1,1 @@
+SELECT id, num, name FROM Test WHERE CAST(id AS TEXT) = '4';

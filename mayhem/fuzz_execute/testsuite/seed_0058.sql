@@ -1,0 +1,1 @@
+select ascii('ㄱ') as ascii from Ascii;

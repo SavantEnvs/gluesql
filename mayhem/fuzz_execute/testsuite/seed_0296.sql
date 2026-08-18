@@ -1,0 +1,1 @@
+SELECT SKIP(id, -2) as col1 FROM Test

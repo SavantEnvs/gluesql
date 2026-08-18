@@ -1,0 +1,1 @@
+SELECT GREATEST(true, false) AS goat;

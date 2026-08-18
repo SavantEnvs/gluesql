@@ -1,0 +1,1 @@
+SELECT 'errrr'! as v1 FROM Test

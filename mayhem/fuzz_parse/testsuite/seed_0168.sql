@@ -1,0 +1,1 @@
+SELECT (SELECT id FROM ProjectItem) as id FROM ProjectItem

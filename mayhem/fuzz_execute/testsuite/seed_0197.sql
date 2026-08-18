@@ -1,0 +1,1 @@
+SELECT KEYS(data) as result FROM USER WHERE id=3

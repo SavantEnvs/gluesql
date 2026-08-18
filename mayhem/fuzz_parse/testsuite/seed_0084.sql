@@ -1,0 +1,1 @@
+INSERT INTO S VALUES (1, 'schema');

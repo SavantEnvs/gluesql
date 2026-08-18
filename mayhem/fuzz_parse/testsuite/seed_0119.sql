@@ -1,0 +1,1 @@
+SELECT name FROM Item WHERE name NOT LIKE '%a%'

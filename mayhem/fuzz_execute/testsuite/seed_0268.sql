@@ -1,0 +1,1 @@
+SELECT SUM(age) IS NULL AS test FROM Item;

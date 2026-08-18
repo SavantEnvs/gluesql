@@ -1,0 +1,1 @@
+SELECT RADIANS(0) as radians_with_zero

@@ -1,0 +1,1 @@
+SELECT id, num, name FROM DropTable1;

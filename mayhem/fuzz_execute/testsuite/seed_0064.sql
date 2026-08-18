@@ -1,0 +1,1 @@
+SELECT ABS('string') AS ABS FROM SingleItem

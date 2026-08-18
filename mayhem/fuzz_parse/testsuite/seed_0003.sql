@@ -1,0 +1,1 @@
+UPDATE TestB SET num = 2 WHERE id = 1

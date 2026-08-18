@@ -1,0 +1,1 @@
+SELECT id FROM Item WHERE id IN (SELECT * FROM Item)

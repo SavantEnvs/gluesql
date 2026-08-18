@@ -1,0 +1,1 @@
+CREATE INDEX idx_id_num ON Multi (id + num DESC);

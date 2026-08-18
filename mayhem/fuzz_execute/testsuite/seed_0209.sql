@@ -1,0 +1,1 @@
+SELECT PI(0) AS pi

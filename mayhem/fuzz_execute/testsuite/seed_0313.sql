@@ -1,0 +1,1 @@
+SELECT add_two(1, null, 2) as r

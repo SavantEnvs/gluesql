@@ -1,0 +1,1 @@
+SELECT REPEAT(name, 2) AS test FROM NullTest

@@ -1,0 +1,1 @@
+SELECT FLOOR('string') AS floor

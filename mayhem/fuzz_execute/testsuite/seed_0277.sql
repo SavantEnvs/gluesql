@@ -1,0 +1,1 @@
+ALTER TABLE Bar RENAME COLUMN name TO new_id

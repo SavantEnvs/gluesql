@@ -1,0 +1,1 @@
+SELECT * FROM Item WHERE verified = True;

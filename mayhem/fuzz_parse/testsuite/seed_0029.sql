@@ -1,0 +1,1 @@
+SELECT REPLACE('GlueSQL') AS test FROM Item

@@ -1,0 +1,1 @@
+INSERT INTO FunctionTest VALUES (GENERATE_UUID(), 1.0)

@@ -1,0 +1,1 @@
+SELECT * FROM Test WHERE id < 4 ORDER BY num DESC;

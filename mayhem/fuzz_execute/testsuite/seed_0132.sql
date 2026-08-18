@@ -1,0 +1,1 @@
+SELECT ~'error' as v1 FROM Test

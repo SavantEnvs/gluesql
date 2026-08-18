@@ -1,0 +1,1 @@
+select append(element, element2) as myappend from Append

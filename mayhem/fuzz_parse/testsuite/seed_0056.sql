@@ -1,0 +1,1 @@
+INSERT INTO Item VALUES ('Let''s meet')

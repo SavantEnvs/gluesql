@@ -1,0 +1,1 @@
+SELECT ROUND('string') AS round

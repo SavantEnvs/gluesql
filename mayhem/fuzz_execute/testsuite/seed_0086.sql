@@ -1,0 +1,1 @@
+SELECT city, SUM(val), MIN(val), COUNT(val) FROM Grouped GROUP BY city

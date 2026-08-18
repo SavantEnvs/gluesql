@@ -1,0 +1,1 @@
+SELECT * FROM Operator WHERE 2 <= id;

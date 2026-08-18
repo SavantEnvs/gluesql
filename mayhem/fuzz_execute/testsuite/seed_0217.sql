@@ -1,0 +1,1 @@
+SELECT DEGREES(NULL) AS degrees;

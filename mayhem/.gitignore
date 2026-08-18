@@ -1,0 +1,5 @@
+# Local cargo build artifacts for the additive mayhem/fuzz and mayhem/kat crates — never
+# commit these; build.sh regenerates them every build. (The root gluesql .gitignore already
+# has a blanket `/**/target/`, which covers this too — kept here for self-documentation.)
+fuzz/target/
+kat/target/

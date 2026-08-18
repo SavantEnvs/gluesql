@@ -1,0 +1,1 @@
+SELECT id FROM IdxDrop WHERE id = 1;

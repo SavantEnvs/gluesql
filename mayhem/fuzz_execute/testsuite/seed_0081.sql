@@ -1,0 +1,1 @@
+SELECT REVERSE(name) AS test FROM NullTest

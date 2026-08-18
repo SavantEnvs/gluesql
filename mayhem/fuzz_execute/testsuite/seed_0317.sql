@@ -1,0 +1,1 @@
+UPDATE TableA SET Foo = 1;

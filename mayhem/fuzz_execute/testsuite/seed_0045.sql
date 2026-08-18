@@ -1,0 +1,1 @@
+SELECT LOWER(a => 2) FROM Item

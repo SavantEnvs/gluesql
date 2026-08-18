@@ -1,0 +1,1 @@
+CREATE INDEX Meta_name ON Meta (name);

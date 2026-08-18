@@ -1,0 +1,1 @@
+INSERT INTO Nothing VALUES (1);

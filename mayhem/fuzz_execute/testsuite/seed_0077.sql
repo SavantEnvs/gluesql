@@ -1,0 +1,1 @@
+SELECT RIGHT(1, 1) AS test FROM SingleItem

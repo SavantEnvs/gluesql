@@ -1,0 +1,1 @@
+SELECT LOG10(10) as log10_with_int

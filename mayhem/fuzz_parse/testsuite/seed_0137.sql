@@ -1,0 +1,1 @@
+SELECT NULLIF('hello', 'hello') AS result

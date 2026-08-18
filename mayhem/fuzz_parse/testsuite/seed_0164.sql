@@ -1,0 +1,1 @@
+select chr(532) as chr from Chr;

@@ -1,0 +1,1 @@
+INSERT INTO ListType VALUES (1, '{{ ok [1, 2, 3] }');

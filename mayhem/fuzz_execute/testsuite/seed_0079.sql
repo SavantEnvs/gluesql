@@ -1,0 +1,1 @@
+SELECT TRIM(LEADING 'xyz' FROM name) FROM Test;

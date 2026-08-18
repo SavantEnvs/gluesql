@@ -1,0 +1,1 @@
+SELECT CALC_DISTANCE(geo1, geo2) AS georesult FROM Foo

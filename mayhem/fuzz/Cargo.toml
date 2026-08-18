@@ -1,0 +1,48 @@
+[package]
+name = "mayhem-fuzz"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+
+[dependencies.gluesql-core]
+path = "../../core"
+
+[dependencies.gluesql_memory_storage]
+path = "../../storages/memory-storage"
+
+# Deliberately its OWN workspace root (empty members list below), even though it lives
+# inside the gluesql repo tree. The gluesql root Cargo.toml (upstream file, never edited)
+# declares an explicit workspace `members = ["cli", "core", "macros", "pkg/rust",
+# "storages/*", "test-suite"]` and knows nothing about mayhem/fuzz; without this table,
+# cargo would walk up, find that root workspace, and fail because this package isn't a
+# declared member ("current package believes it's in a workspace when it's not"). This
+# keeps the port fully additive (no edit to the upstream workspace file). The path
+# dependencies above (gluesql-core, gluesql_memory_storage) still resolve their OWN
+# `.workspace = true` manifest fields against the real gluesql root workspace, because
+# cargo looks that up from EACH crate's own directory, not from the crate that depends on
+# it — confirmed on zeekstd's analogous mayhem/fuzz/Cargo.toml in this same cohort.
+[workspace]
+members = ["."]
+
+[profile.release]
+debug = 1
+
+[[bin]]
+name = "fuzz_parse"
+path = "fuzz_targets/fuzz_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "fuzz_execute"
+path = "fuzz_targets/fuzz_execute.rs"
+test = false
+doc = false
+bench = false

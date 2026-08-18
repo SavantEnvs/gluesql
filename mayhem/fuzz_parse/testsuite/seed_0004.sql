@@ -1,0 +1,1 @@
+CREATE INDEX idx_num_desc ON Test (num DESC);

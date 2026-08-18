@@ -1,0 +1,1 @@
+SELECT DEDUP(CAST('[1, 2, 3, 3, 4, 5, 5]' AS List)) as actual

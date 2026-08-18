@@ -1,0 +1,1 @@
+SELECT id FROM InsertTest WHERE case_no = 10

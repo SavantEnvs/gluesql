@@ -1,0 +1,1 @@
+SELECT CAST('1.1' AS Decimal) AS cast FROM Item

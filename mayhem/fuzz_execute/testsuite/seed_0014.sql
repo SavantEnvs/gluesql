@@ -1,0 +1,1 @@
+SELECT id, num, name FROM Test WHERE id <= 1;

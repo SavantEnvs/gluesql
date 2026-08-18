@@ -1,0 +1,1 @@
+SELECT POWER('string',2.0) AS power

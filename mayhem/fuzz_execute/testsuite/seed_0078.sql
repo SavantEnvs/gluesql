@@ -1,0 +1,1 @@
+SELECT AVG(id), AVG(quantity) FROM Item

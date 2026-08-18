@@ -1,0 +1,1 @@
+SELECT TAN(false) AS tan

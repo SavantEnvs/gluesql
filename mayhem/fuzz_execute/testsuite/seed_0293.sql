@@ -1,0 +1,1 @@
+SELECT RADIANS(NULL) AS radians

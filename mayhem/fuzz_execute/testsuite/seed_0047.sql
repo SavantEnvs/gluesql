@@ -1,0 +1,1 @@
+SELECT LOG2(NULL) AS log2

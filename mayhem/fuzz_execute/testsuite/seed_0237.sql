@@ -1,0 +1,1 @@
+SELECT name FROM Item WHERE name = 'Amelia' AND name ILIKE 10

@@ -1,0 +1,1 @@
+SELECT RIGHT('Words', -4) AS test FROM SingleItem

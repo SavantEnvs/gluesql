@@ -1,0 +1,1 @@
+SELECT EmptyItem.* FROM EmptyItem HAVING TRUE;

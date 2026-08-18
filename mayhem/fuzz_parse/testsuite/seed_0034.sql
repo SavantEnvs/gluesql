@@ -1,0 +1,1 @@
+SELECT id, num FROM Test WHERE 1 - id IS NULL;

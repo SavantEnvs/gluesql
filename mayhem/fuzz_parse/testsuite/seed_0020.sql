@@ -1,0 +1,1 @@
+SELECT field_one / field_two AS div FROM Item;

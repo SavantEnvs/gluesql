@@ -1,0 +1,1 @@
+SELECT ACOS('string') AS acos

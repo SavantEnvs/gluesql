@@ -1,0 +1,1 @@
+ALTER TABLE Referencing RENAME COLUMN referenced_id to new_id

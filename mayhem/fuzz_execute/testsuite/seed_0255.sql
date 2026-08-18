@@ -1,0 +1,1 @@
+INSERT INTO Foo (id) VALUES (1)

@@ -1,0 +1,1 @@
+SELECT SPLICE(CAST('[1, 2, 3]' AS List), 2, 4, 9), AS actual

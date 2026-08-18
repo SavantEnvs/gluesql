@@ -1,0 +1,1 @@
+SELECT LOG(10, NULL) AS log

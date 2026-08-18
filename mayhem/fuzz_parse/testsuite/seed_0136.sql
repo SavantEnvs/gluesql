@@ -1,0 +1,1 @@
+Show columns from mytable1

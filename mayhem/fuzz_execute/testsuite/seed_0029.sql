@@ -1,0 +1,1 @@
+select concat('ab', 'cd', 'ef') as myconcat;

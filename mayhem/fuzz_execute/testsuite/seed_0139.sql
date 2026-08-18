@@ -1,0 +1,1 @@
+SELECT DISTINCT menu FROM Restaurant ORDER BY UNWRAP(menu, 'price')

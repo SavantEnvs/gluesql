@@ -1,0 +1,1 @@
+SELECT 12 & null AS and_result from Test

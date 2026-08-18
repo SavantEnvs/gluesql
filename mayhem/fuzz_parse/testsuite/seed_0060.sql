@@ -1,0 +1,1 @@
+SELECT LCM(right, left) AS test FROM LcmStr

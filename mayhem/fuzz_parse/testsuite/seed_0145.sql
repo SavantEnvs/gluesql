@@ -1,0 +1,1 @@
+CREATE TABLE Test2 (id INTEGER, list LIST)

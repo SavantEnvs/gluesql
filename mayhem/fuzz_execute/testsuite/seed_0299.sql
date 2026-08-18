@@ -1,0 +1,1 @@
+SELECT LAST_DAY(timestamp) as date FROM LastDay WHERE id = 4;

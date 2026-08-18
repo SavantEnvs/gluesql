@@ -1,0 +1,1 @@
+INSERT INTO TypeMatch values(GENERATE_UUID(), 1.0, 1, true)

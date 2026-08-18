@@ -1,0 +1,9 @@
+project: savantenvs/gluesql
+target: fuzz_execute
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_execute/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_execute
+    libfuzzer: true
+    dictionary: /mayhem/fuzz_execute.dict

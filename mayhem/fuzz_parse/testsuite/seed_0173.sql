@@ -1,0 +1,1 @@
+SELECT array->CAST(3 AS INT8) AS result FROM ArrowSample;

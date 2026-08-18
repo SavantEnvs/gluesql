@@ -1,0 +1,1 @@
+SELECT INITCAP(a => 2) FROM Item

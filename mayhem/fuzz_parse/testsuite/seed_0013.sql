@@ -1,0 +1,1 @@
+SELECT id, num FROM Test ORDER BY id ASC, num DESC

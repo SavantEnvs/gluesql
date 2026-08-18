@@ -1,0 +1,1 @@
+SELECT GET_X('cheese') AS ptx

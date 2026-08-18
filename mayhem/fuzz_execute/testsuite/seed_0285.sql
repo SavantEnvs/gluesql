@@ -1,0 +1,1 @@
+SELECT VALUES(data) as result FROM USER WHERE id=3

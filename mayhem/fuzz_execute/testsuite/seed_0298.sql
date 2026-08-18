@@ -1,0 +1,1 @@
+SELECT * FROM Multi ORDER BY id ASC, id + num DESC;

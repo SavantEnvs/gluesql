@@ -1,0 +1,1 @@
+SELECT MAX(id), MAX(quantity) FROM Item

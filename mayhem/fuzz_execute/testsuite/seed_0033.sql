@@ -1,0 +1,1 @@
+SELECT id, num FROM Test LIMIT 1 OFFSET 1

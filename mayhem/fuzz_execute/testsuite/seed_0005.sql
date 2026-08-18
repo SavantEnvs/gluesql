@@ -1,0 +1,1 @@
+SELECT name FROM Item WHERE LOWER(name) = 'abcd';

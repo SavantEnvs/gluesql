@@ -1,0 +1,1 @@
+SELECT SIGN('string', 'string2') AS SIGN

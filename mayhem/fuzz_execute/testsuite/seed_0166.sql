@@ -1,0 +1,1 @@
+SELECT CAST(1 AS STRING FORMAT 'ASCII') AS bytes_to_string;

@@ -1,0 +1,1 @@
+INSERT INTO Bytea VALUES (X'123')

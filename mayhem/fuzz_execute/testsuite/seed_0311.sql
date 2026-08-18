@@ -1,0 +1,1 @@
+SELECT IS_EMPTY(map_items) as result FROM IsEmpty WHERE id=1;

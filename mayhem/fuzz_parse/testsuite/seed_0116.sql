@@ -1,0 +1,1 @@
+SELECT EXP(3) as exp_with_int;

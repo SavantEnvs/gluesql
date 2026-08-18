@@ -1,0 +1,1 @@
+INSERT INTO RenameCol VALUES (1);

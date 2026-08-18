@@ -1,0 +1,1 @@
+SELECT ABS('string', 'string2') AS ABS

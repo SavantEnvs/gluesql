@@ -1,0 +1,1 @@
+SELECT DEGREES(0) as degrees_with_zero;

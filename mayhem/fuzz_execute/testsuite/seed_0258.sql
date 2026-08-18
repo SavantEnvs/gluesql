@@ -1,0 +1,1 @@
+select take(0, 3) as mymistake from Take;

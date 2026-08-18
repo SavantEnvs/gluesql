@@ -1,0 +1,1 @@
+select take(items, 5) as mygoodtake from Take;

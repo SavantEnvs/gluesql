@@ -1,0 +1,1 @@
+select chr(num) as chr from Chr;

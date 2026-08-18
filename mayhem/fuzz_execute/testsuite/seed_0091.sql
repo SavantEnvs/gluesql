@@ -1,0 +1,1 @@
+SELECT TRIM(1 FROM TRIM('t' FROM 'tartare')) AS test FROM Test

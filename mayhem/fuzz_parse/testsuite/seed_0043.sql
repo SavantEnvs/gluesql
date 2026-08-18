@@ -1,0 +1,1 @@
+SELECT SUBSTR('ABC', -1, 4) AS test FROM SingleItem

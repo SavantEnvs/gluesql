@@ -1,0 +1,1 @@
+CREATE TABLE MixDiv (dividend INTEGER NULL, divisor FLOAT NULL)

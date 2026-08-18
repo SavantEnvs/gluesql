@@ -1,0 +1,1 @@
+CREATE TABLE AggregateTarget (count INTEGER);

@@ -1,0 +1,1 @@
+SELECT LN('string') AS log10

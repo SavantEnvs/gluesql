@@ -1,0 +1,1 @@
+CREATE TABLE TestB (id INTEGER);

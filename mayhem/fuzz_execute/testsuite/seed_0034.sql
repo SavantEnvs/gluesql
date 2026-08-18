@@ -1,0 +1,1 @@
+UPDATE TableC SET uid = (SELECT null_val FROM TableC);

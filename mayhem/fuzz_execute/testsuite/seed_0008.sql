@@ -1,0 +1,1 @@
+SELECT CEIL('string' TO DAY) AS ceil;

@@ -1,0 +1,1 @@
+INSERT INTO TimestampLog VALUES (1, '12345-678', '2021-05-01')

@@ -1,0 +1,1 @@
+SELECT id FROM Item WHERE id = (SELECT * FROM Item AS I LIMIT 1)

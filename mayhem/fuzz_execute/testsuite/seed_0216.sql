@@ -1,0 +1,1 @@
+SELECT COUNT(val), COUNT(*) FROM AllNull

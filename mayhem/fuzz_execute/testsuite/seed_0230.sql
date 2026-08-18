@@ -1,0 +1,1 @@
+SELECT RPAD(name, 10, 'ab', 'cd') FROM Item

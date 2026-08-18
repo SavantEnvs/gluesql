@@ -1,0 +1,1 @@
+SELECT * FROM Arith WHERE name AND id

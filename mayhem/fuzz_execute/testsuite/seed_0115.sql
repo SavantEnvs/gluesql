@@ -1,0 +1,1 @@
+SELECT POSITION(1 IN 'cheese') AS test

@@ -1,0 +1,1 @@
+SELECT ~SUBSTR('123', 2, 3) AS test FROM SingleItem

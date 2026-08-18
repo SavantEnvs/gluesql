@@ -1,0 +1,1 @@
+SELECT id FROM IdxCreate WHERE id * 2 = 6;

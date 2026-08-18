@@ -1,0 +1,1 @@
+INSERT INTO Test (id, num) VALUES (3, 4), (4, 8)

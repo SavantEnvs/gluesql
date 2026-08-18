@@ -1,0 +1,1 @@
+CREATE TABLE Bytea (bytes BYTEA)

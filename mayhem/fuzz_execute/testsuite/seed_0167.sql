@@ -1,0 +1,1 @@
+SELECT 'ss' & 'sp' AS and_result from Test

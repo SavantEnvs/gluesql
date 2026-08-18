@@ -1,0 +1,1 @@
+SELECT EXP(NULL) AS exp

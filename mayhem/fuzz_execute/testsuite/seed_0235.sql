@@ -1,0 +1,1 @@
+select ascii(text) as ascii from Ascii;

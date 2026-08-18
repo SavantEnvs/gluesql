@@ -1,0 +1,1 @@
+SELECT TAN(1.0, 2.0) AS tan

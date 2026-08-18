@@ -1,0 +1,1 @@
+INSERT INTO DropCol VALUES (1, 2);

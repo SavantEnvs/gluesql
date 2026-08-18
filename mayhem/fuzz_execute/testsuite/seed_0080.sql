@@ -1,0 +1,1 @@
+UPDATE (SELECT * FROM ErrTestTable) SET id = 1

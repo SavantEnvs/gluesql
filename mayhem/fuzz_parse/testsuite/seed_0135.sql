@@ -1,0 +1,1 @@
+SELECT COS(false) AS cos

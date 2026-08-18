@@ -1,0 +1,1 @@
+SELECT EXTRACT(microseconds FROM '2011-01-1');

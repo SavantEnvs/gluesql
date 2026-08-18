@@ -1,0 +1,1 @@
+SELECT id FROM Player WHERE id IN (SELECT id, name FROM Player WHERE id = 0)

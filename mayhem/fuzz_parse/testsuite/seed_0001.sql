@@ -1,0 +1,1 @@
+SELECT * FROM IdxValue WHERE flag = ('ABC' IS NULL);

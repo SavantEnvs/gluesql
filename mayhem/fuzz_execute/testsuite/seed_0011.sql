@@ -1,0 +1,1 @@
+SELECT RAND('string', 'string2') AS rand

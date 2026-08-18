@@ -1,0 +1,1 @@
+SELECT _doc FROM C

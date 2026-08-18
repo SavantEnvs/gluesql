@@ -1,0 +1,1 @@
+SELECT CAST(LOWER(number) AS INTEGER) AS cast FROM Item

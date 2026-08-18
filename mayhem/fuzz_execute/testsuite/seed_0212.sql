@@ -1,0 +1,1 @@
+DROP INDEX Test.idx_id.IndexC;

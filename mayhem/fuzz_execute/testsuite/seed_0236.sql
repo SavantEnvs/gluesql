@@ -1,0 +1,1 @@
+SELECT ADD_MONTH('2015-14-05',1) AS test

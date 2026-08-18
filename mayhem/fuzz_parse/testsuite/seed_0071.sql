@@ -1,0 +1,1 @@
+CREATE TABLE TargetTableWithData AS SELECT * FROM CreateTable2

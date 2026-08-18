@@ -1,0 +1,1 @@
+SELECT POWER(NULL,2.0) AS power

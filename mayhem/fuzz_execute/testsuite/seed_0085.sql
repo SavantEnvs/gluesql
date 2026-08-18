@@ -1,0 +1,1 @@
+SELECT FIND_IDX('cheese', 's', -1) AS test

@@ -1,0 +1,1 @@
+CREATE INDEX Primary ON Foo (id);

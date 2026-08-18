@@ -1,0 +1,1 @@
+select elements as myappend from Foo;

@@ -1,0 +1,1 @@
+UPDATE Allegro SET id = 100 WHERE id = 1

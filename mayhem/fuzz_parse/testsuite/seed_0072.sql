@@ -1,0 +1,1 @@
+SELECT RTRIM(name, 'xyz ') AS test FROM Item

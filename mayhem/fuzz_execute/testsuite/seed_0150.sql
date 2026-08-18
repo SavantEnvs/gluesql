@@ -1,0 +1,1 @@
+SELECT SQRT(NULL) AS sqrt

@@ -1,0 +1,1 @@
+SELECT MIN(DISTINCT age) FROM Item

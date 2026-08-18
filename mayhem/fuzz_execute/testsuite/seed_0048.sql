@@ -1,0 +1,1 @@
+SELECT LOG(10, 'string') AS log

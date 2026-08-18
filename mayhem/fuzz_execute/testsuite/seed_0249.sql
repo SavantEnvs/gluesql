@@ -1,0 +1,1 @@
+SELECT SORT(list) AS list FROM Test2

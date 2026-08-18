@@ -1,0 +1,1 @@
+SELECT SLICE(list, -2, 4) AS value FROM Test;

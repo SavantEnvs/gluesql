@@ -1,0 +1,1 @@
+SELECT array->CAST(3 AS UINT128) AS result FROM ArrowSample;

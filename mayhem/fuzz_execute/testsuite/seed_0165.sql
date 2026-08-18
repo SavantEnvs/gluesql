@@ -1,0 +1,1 @@
+SELECT RTRIM(name, NULL) AS test FROM NullTest

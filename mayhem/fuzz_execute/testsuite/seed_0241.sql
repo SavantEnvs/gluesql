@@ -1,0 +1,1 @@
+UPDATE Item SET new_field = 'Hello'

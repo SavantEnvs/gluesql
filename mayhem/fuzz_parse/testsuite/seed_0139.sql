@@ -1,0 +1,1 @@
+SELECT SQRT(64) as sqrt_with_int

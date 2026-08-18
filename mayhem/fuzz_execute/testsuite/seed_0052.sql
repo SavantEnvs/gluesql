@@ -1,0 +1,1 @@
+SELECT * FROM NullIdx WHERE flag = True;

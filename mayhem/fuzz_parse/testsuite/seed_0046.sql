@@ -1,0 +1,1 @@
+SELECT NULL IN (1, 2, 3, NULL) as res

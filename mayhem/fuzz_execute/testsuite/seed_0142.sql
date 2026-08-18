@@ -1,0 +1,1 @@
+INSERT INTO Items (id) VALUES (3, 'sql')

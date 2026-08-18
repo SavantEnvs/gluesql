@@ -1,0 +1,1 @@
+SELECT TRUNC(NULL) AS actual

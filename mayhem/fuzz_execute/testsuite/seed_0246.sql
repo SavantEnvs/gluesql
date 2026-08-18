@@ -1,0 +1,1 @@
+SELECT ratio FROM Item GROUP BY id, city

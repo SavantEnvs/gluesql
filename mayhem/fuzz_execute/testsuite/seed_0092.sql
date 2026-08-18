@@ -1,0 +1,1 @@
+SELECT * FROM TimeLog WHERE TIME '23:00:00.123' > 'PM 1:00';

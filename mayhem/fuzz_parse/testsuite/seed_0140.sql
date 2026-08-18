@@ -1,0 +1,1 @@
+select concat_ws('', 'ab', 'cd', 'ef') as myconcat from Concat;

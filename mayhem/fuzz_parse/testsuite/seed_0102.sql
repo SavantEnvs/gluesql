@@ -1,0 +1,1 @@
+INSERT INTO Allegro VALUES (NULL, 'hello');

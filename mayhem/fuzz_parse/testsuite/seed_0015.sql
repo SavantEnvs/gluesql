@@ -1,0 +1,1 @@
+SELECT ENTRIES(map) AS test FROM Item

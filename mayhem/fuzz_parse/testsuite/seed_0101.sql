@@ -1,0 +1,1 @@
+SELECT * FROM TableA WHERE test IN (500, 300)

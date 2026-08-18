@@ -1,0 +1,1 @@
+SELECT INTERVAL '111' DAY TO Second FROM IntervalLog;

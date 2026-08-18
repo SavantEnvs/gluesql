@@ -1,0 +1,1 @@
+select concat_ws() as myconcat from Concat;

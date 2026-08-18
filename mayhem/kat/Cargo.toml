@@ -1,0 +1,19 @@
+[package]
+name = "mayhem-kat"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "kat"
+path = "main.rs"
+
+[dependencies.gluesql-core]
+path = "../../core"
+
+[dependencies.gluesql_memory_storage]
+path = "../../storages/memory-storage"
+
+# Isolate from the real gluesql root workspace, same reasoning as mayhem/fuzz/Cargo.toml.
+[workspace]
+members = ["."]

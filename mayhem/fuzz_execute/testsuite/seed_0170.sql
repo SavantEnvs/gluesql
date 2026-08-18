@@ -1,0 +1,1 @@
+SELECT * FROM IdxValue WHERE flag = (True AND False);
